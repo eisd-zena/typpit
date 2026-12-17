@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="ko"><head>
+<meta charset="utf-8"><meta name="referrer" content="strict-origin-when-cross-origin"><meta name="robots" content="noindex,nofollow"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Typpit · r/Typhography3</title><meta name="theme-color" content="#0e0f10">
+<meta name="description" content="이 밈 원본 아시는 분? 로우폴리 밈의 단서를 댓글로 모으는 타이포그래피 수업 게시판입니다.">
+<link rel="icon" href="./favicon.svg" type="image/svg+xml">
+<link rel="preload" href="./Pretendard-Medium.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="./style.css"><script src="./main.js" defer></script>
+</head><body>
+<header><div class="top">
+ <button class="circle" data-drawer aria-label="주제 메뉴 열기"><span data-icon="bars"></span></button>
+ <a class="wordmark" data-home href="./">Typpit</a>
+ <form id="lookup" role="search"><img src="./favicon.svg" width="26" height="26" alt=""><input id="search" type="search" placeholder="Search Typpit" aria-label="게시물과 주제 검색" maxlength="90" autocomplete="off" enterkeyhint="search"></form>
+ <button class="circle" id="globalMenu" aria-label="더보기"><span data-icon="more"></span></button>
+</div></header>
+<div class="shell">
+<section id="channel">
+<div class="banner">이 밈 원본 아시는분?</div>
+<div class="identity">
+ <a href="./" data-home class="emblem" aria-label="커뮤니티 홈"><img src="./fih.webp" alt="fih"></a>
+ <h1>r/Typhography3</h1><div class="space"></div>
+ 
+ <button class="pill ink" id="share" aria-label="채널 공유"><span data-icon="share"></span><span>공유</span></button>
+</div>
+</section>
+<div class="layout"><main id="main">
+<div id="feed">
+<div class="sortrow">
+<div class="selector"><button id="sortLabel" aria-expanded="false"><span id="order">Best</span><span data-icon="down"></span></button>
+ <div id="sorts" class="drop" hidden><button data-order="original" aria-pressed="true">Best</button><button data-order="number">주제순</button><button data-order="recent">최신순</button><button data-order="count">댓글 많은 순</button><button data-order="saved">저장한 글</button></div></div>
+<div class="selector"><button id="viewLabel" aria-label="피드 보기 방식" aria-expanded="false"><span id="displayIcon"><span data-icon="cards"></span></span><span data-icon="down"></span></button>
+ <div id="modes" class="drop" hidden><button data-view="cards" aria-pressed="true">카드 보기</button><button data-view="list">목록 보기</button></div></div>
+<span id="amount"></span></div>
+<details open id="highlights"><summary><span data-icon="pin"></span>Community highlights<span data-icon="down"></span></summary>
+ <div class="highlightRow"><button class="highlight" data-drawer><div><b>내 주제의 밈 찾기</b><small>주제별 게시물 모아보기</small><span class="flair yellow">주제 목록</span></div><img src="./meme-10.svg" alt=""></button>
+ <a class="highlight" href="./viewer.html" target="_blank" rel="noopener"><div><b>페이퍼 토이 도안 받기</b><small>모형 24개 · A4 PDF</small><span class="flair mint">3D Viewer</span></div><img src="./meme-23.svg" alt=""></a></div>
+</details>
+<div id="results" hidden></div>
+<div id="list"><div class="waiting">게시물을 불러오는 중…</div></div></div>
+<div id="thread" hidden></div>
+</main>
+<aside id="rail" aria-label="커뮤니티 정보와 주제 목록" tabindex="0">
+<section class="info"><h2>Typhography3</h2>
+<p>몇 번을 저장하고 옮기는 동안 글자는 사라지고 모양만 남았어요. 내 주제의 밈을 찾아 원본의 단서를 댓글로 남겨주세요.</p>
+<div class="facts"><span data-icon="calendar"></span>Created Dec 18, 2026</div><div class="facts"><span data-icon="globe"></span>Public</div>
+<div class="stats"><div><span id="posttotal">–</span>게시물</div><div><span id="replytotal">–</span>댓글</div></div>
+</section>
+<section class="index"><h3>Community bookmarks</h3>
+<a class="bookmark" href="./viewer.html" target="_blank" rel="noopener"><span data-icon="cube"></span>3D Viewer</a>
+<button class="bookmark" data-drawer>전체 주제 보기</button>
+</section>
+<section class="index"><h3>Topics</h3><div id="topics"></div></section>
+<div class="about">Typpit · Typography 3<br>수업 프로젝트로 만든 패러디 커뮤니티<br><a class="license" href="./Pretendard-LICENSE.txt" target="_blank" rel="noopener">Pretendard · OFL 1.1</a></div>
+</aside></div></div>
+<dialog id="drawer"><div class="modalbar"><h2>r/Typhography3</h2><button class="round" data-dismiss aria-label="닫기"><span data-icon="x"></span></button></div><div class="drawerbody"><a data-home href="./" class="bookmark">전체 게시물</a><div id="alltopics"></div></div></dialog>
+<dialog id="options"><div class="modalbar"><h2 id="optTitle">Typpit</h2><button class="round" data-dismiss aria-label="닫기"><span data-icon="x"></span></button></div><div class="fields" id="optionLinks"></div></dialog>
+<dialog id="sharing"><div class="modalbar"><h2>링크 공유</h2><button class="round" data-dismiss aria-label="닫기"><span data-icon="x"></span></button></div><div class="fields"><input id="copytext" aria-label="공유할 주소" readonly><button class="pill ink" id="copybtn">링크 복사</button><p id="copyhint"></p></div></dialog>
+<div id="notice" role="status" hidden></div>
+<noscript>댓글을 읽고 쓰려면 자바스크립트를 켜주세요.</noscript>
+</body></html>
